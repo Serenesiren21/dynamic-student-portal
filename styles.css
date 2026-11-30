@@ -1,0 +1,48 @@
+/* Dynamic Student Portal - shared stylesheet (Labs 5 and 6) */
+:root { --brand:#0e4d45; --accent:#f4c430; --bg:#f6f8f5; --text:#18231f; --line:#c9d3cd; }
+* { box-sizing: border-box; }
+body { margin:0; font-family:"Segoe UI", Arial, sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+h1, h2, h3 { font-family:Georgia, "Times New Roman", serif; color:var(--brand); line-height:1.25; }
+a { color:var(--brand); }
+
+/* Lab 6: Flexbox navigation */
+header { background:var(--brand); padding:.75rem 1rem; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:.5rem; }
+.site-title { margin:0; font-family:Georgia, serif; font-size:1.35rem; color:#fff; }
+nav ul { display:flex; flex-wrap:wrap; gap:.5rem; list-style:none; margin:0; padding:0; }
+nav a { display:block; padding:.35rem .8rem; color:#fff; text-decoration:none; border-radius:3px; }
+nav a:hover, nav a:focus, nav a[aria-current="page"] { background:var(--accent); color:var(--text); }
+
+main { max-width:1000px; margin:1.5rem auto; padding:0 1rem; }
+
+/* Lab 6: responsive two-column Grid (mobile first) */
+.layout { display:grid; grid-template-columns:1fr; gap:1.5rem; }
+@media (min-width:700px) { .layout { grid-template-columns:2fr 1fr; } }
+.banner { width:100%; height:auto; border-radius:4px; }
+.intro { font-size:1.1rem; }
+aside { align-self:start; background:#fff; border:1px solid var(--line); border-left:5px solid var(--accent); padding:1rem; }
+#student-list { padding-left:1.2rem; }
+#student-list li { margin-bottom:.4rem; }
+
+button { background:var(--brand); color:#fff; border:0; padding:.6rem 1.1rem; border-radius:3px; font:inherit; cursor:pointer; }
+button:hover, button:focus { background:#0a362f; }
+.error { color:#b00020; }
+.success { color:#1b7a3a; }
+
+/* Lab 3: timetable */
+.table-wrap { overflow-x:auto; }
+table { border-collapse:collapse; width:100%; background:#fff; }
+caption { font-weight:700; text-align:left; padding:.5rem 0; }
+th, td { border:1px solid var(--line); padding:.6rem; text-align:center; }
+thead th { background:var(--brand); color:#fff; }
+tbody tr:nth-child(even) { background:#edf2ee; }
+
+/* Lab 4 and 5: registration form */
+form { max-width:560px; background:#fff; border:1px solid var(--line); padding:1.25rem; }
+label { display:block; margin-top:.9rem; font-weight:600; }
+input[type="text"], input[type="email"], input[type="date"], select { width:100%; margin-top:.3rem; padding:.55rem; border:1px solid #8a9a92; border-radius:3px; font:inherit; }
+fieldset { margin-top:1rem; border:1px solid var(--line); }
+fieldset label { display:inline-block; margin:.3rem 1rem .3rem 0; font-weight:400; }
+form button { margin-top:1.2rem; background:var(--accent); color:var(--text); font-weight:700; }
+form button:hover, form button:focus { background:#dcae15; }
+
+footer { margin-top:2rem; padding:1rem; background:var(--brand); color:#fff; text-align:center; }

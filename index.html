@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dynamic Student Portal | Home</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Lab 5 precedence demo: font-size is set externally (1.1rem), internally (1.15rem) and inline (1.2rem).
+       Inline wins, then internal, then external. -->
+  <style>.intro { font-size: 1.15rem; }</style>
+</head>
+<body>
+  <header>
+    <p class="site-title">Dynamic Student Portal</p>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="timetable.html">Timetable</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <section>
+      <h1>Welcome to the Dynamic Student Portal</h1>
+      <p class="intro" style="font-size: 1.2rem;">Check your weekly timetable, register as a new student and see who has already joined.</p>
+      <img class="banner" src="images/banner.svg" alt="Campus buildings under a rising sun">
+    </section>
+
+    <aside>
+      <h2 id="student-count">Registered Students: 0</h2>
+      <button id="show-students" type="button">Show Registered Students</button>
+      <p id="load-error" class="error" role="alert"></p>
+      <ul id="student-list"></ul>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Dynamic Student Portal. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
